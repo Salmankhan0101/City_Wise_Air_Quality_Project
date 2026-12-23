@@ -8,6 +8,8 @@ This project uses trained machine learning models to estimate air quality (AQI) 
 - **CSV batch:** upload a CSV to get the AQI for many rows.
 - **Model info:** see how accurate the model is.
 
+https://citywiseairqualityproject-2bzrqgenv6zg5y6rhplj2j.streamlit.app/
+
 Live data comes from Open-Meteo, which is free and needs no API key.
 
 ## Files needed for Streamlit
